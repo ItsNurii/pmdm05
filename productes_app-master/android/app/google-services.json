@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "320228607047",
+    "firebase_url": "https://flutter-app-productes-194e6-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "flutter-app-productes-194e6",
+    "storage_bucket": "flutter-app-productes-194e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320228607047:android:36ce8d491bb2d1333a5d62",
+        "android_client_info": {
+          "package_name": "com.example.productes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOYXC5zaaOhNGk1BIKgW-uQRFeUM-EqFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
